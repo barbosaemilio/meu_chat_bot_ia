@@ -8,13 +8,13 @@ Original file is located at
 """
 
 from flask import Flask, render_template, request
-from google.colab import userdata
+import os
 import openai
 
 app = Flask(__name__)
 
-# Lê a chave dos Secrets do Colab
-CHAVE_API = userdata.get("OPENROUTER_API_KEY")
+# Lê a chave das variáveis de ambiente
+CHAVE_API = os.getenv("OPENROUTER_API_KEY")
 
 client = openai.OpenAI(
     base_url="https://openrouter.ai/api/v1",

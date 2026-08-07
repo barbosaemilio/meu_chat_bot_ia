@@ -48,7 +48,7 @@ def index():
             except Exception as e:
                 resposta = f"Erro: {e}"
 
-    return render_template("chatbot.html", pergunta=pergunta, resposta=resposta)
+    return render_template("index.html", pergunta=pergunta, resposta=resposta)
 
 
 if __name__ == "__main__":
